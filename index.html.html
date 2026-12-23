@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birth date task - portal mockup</title>
+<meta name="claude:search" content="Interactive mockup of a portal task where an employee confirms their real birth date. A My Tasks list opens a Task Action page with a tick box, a year and month calendar, and Confirm and Remind me later buttons. Looks like an internal HR task portal.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{--line:#e2e8f0}
+body{margin:0;background:#f4f5f7}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.pf{--pc:#6366f1;--pd:#4f46e5;--sc:#8b5cf6;--bp:#f4f5f7;--bt:#f1f5f9;--tp:#1e293b;--ts:#475569;--tm:#94a3b8;--nav:#585d73;--nav-a:#4338ca;--nav-bg:#e0e7ff;--bc:#e2e8f0;--gr:#15803d;
+ font-family:'Inter',-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--tp);background:var(--bp);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;font-size:14px;margin-bottom:10px}
+.pf *{box-sizing:border-box}
+.ps{width:230px;flex:none;background:#fff;border-right:1px solid var(--bc);padding-bottom:16px}
+.ps-h{padding:12px 16px;border-bottom:1px solid var(--bc)}
+.ps-h b{display:block;font-size:22px;font-weight:800;color:#4777bb;line-height:1}
+.ps-h small{font-size:10px;font-weight:700;color:#4777bb}.ps-h small span{color:#f5860e}
+.ps-g{padding:12px 20px 4px;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--tm)}
+.ps a{display:flex;align-items:center;margin:2px 10px;padding:8px 12px;border-radius:8px;color:var(--nav);font-size:13px;font-weight:500}
+.ps a i{width:18px;margin-right:10px;text-align:center;opacity:.85}
+.ps a.on{background:var(--nav-bg);color:var(--nav-a)}
+.ps a em{margin-left:auto;font-style:normal;background:#3b82f6;color:#fff;font-size:11px;border-radius:999px;width:18px;height:18px;display:flex;align-items:center;justify-content:center}
+.pm{flex:1;min-width:0}
+.ph{height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;background:linear-gradient(135deg,#fff,#f8fafc);border-bottom:1px solid var(--bc)}
+.ph h4{margin:0;font-size:21px;font-weight:700;position:relative;padding-left:14px}
+.ph h4::before{content:'';position:absolute;left:0;top:20%;height:60%;width:4px;border-radius:2px;background:linear-gradient(180deg,var(--pc),var(--sc))}
+.pu{display:flex;align-items:center;gap:10px;font-weight:500;font-size:13px}
+.pu .ic{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff}
+.pu .av{width:34px;height:34px;border-radius:50%;border:2px solid var(--pc);background:#e0e7ff;color:var(--pd);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700}
+.pc{padding:20px 24px}
+.box{background:#fff;border:1px solid var(--bc);border-radius:10px;padding:18px}
+.box h5{margin:0 0 14px;font-size:18px;display:flex;align-items:center;gap:8px}
+.cnt{background:var(--pc);color:#fff;font-size:12px;border-radius:999px;padding:2px 9px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;background:#f8fafc;border-radius:8px;padding:6px;margin-bottom:12px}
+.tabs span{padding:7px 12px;border-radius:6px;font-size:13px;color:var(--ts)}
+.tabs span.on{background:var(--pc);color:#fff}
+.tabs b{font-weight:500;opacity:.8;margin-left:4px}
+.tw{overflow-x:auto}
+.tw table{width:100%;border-collapse:collapse;min-width:760px}
+.tw th{background:#f9fafc;text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--ts);padding:10px}
+.tw td{padding:14px 10px;border-top:1px solid var(--bc);font-size:13px;vertical-align:middle}
+.tw .sm{display:block;color:var(--tm);font-size:12px;margin-top:4px}
+.rt{background:#e0e7ff;color:#3730a3;font-size:11px;font-weight:700;padding:4px 8px;border-radius:5px;text-transform:uppercase}
+.st{background:#fef3c7;color:#92400e;font-size:12px;padding:4px 8px;border-radius:5px}
+.cs{background:#fee2e2;color:#991b1b;font-size:12px;padding:4px 8px;border-radius:5px}
+.dep{display:inline-block;background:#e0e7ff;color:#3730a3;font-size:11px;padding:2px 7px;border-radius:5px;margin-top:4px}
+.pb{border-radius:7px;font:600 13px inherit;padding:0 14px;min-height:36px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.pb1{background:var(--pc);color:#fff;border:0}
+.pbg{background:var(--gr);color:#fff;border:0;min-height:40px;padding:0 18px}
+.pbg:disabled{background:#86b99a;cursor:not-allowed}
+.pb2{background:#f8fafc;border:1px solid var(--bc);color:var(--tp)}
+.back{margin-bottom:12px}
+.card{background:#fff;border:1px solid var(--bc);border-radius:10px;overflow:hidden}
+.card-h{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:14px 18px;background:#f8fafc;border-bottom:1px solid var(--bc)}
+.card-h h5{margin:0;font-size:17px;display:flex;gap:8px;align-items:center}
+.card-b{padding:18px 24px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:16px}
+.lb{font-size:10.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--tm);margin-bottom:4px}
+.fv{border:1px solid var(--bc);background:#f8fafc;border-radius:6px;padding:6px 10px;font-size:13px}
+.hl{border:1px solid #c7d2fe;background:#f5f7ff;border-radius:8px;padding:10px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:16px}
+.hl div{background:#fff;border-radius:6px;padding:8px 10px;font-size:13px}
+.rs{border-left:4px solid var(--pc);background:#eef2ff;border-radius:6px;padding:12px 16px;margin-bottom:18px}
+.rs b{color:#1e40af;display:block;margin-bottom:4px}
+.rs p{margin:0;font-size:13.5px;line-height:1.55}
+.ck{display:flex;gap:10px;align-items:center;border:1px solid var(--bc);border-radius:8px;padding:12px 14px;cursor:pointer;font-size:14px;margin-bottom:12px}
+.ck input{width:18px;height:18px;accent-color:var(--gr)}
+.ck:has(input:checked){border-color:var(--gr);background:#f0fdf4}
+.cal{border:1px solid var(--bc);border-radius:8px;padding:14px;margin-bottom:14px;max-width:340px}
+.cal p{margin:0 0 10px;font-weight:600;font-size:13.5px}
+.cal-top{display:flex;gap:8px;margin-bottom:10px}
+.cal-top select{flex:1;font:14px inherit;padding:6px 8px;border:1px solid #cbd5e1;border-radius:6px;background:#fff}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center}
+.grid span{font-size:11px;color:var(--tm);padding:4px 0}
+.grid button{border:0;background:none;font:13px inherit;padding:7px 0;border-radius:6px;cursor:pointer;color:var(--tp)}
+.grid button:hover{background:var(--bt)}
+.grid button.on{background:var(--pc);color:#fff}
+.sel{margin-top:10px;font-size:13px;color:var(--ts)}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.done{display:none;margin:12px 0 0;color:var(--gr);font-weight:600;font-size:13.5px}
+.ntabs{display:flex;gap:18px;flex-wrap:wrap;border-top:1px solid var(--bc);padding:12px 24px;font-size:13px;color:var(--ts)}
+.ntabs .on{color:var(--pc);font-weight:600}
+@media(max-width:760px){.ps{display:none}.g3,.hl{grid-template-columns:minmax(0,1fr)}}
+
+.pf{border:0;border-radius:0;min-height:100vh;margin:0}
+.tabs span{cursor:pointer}
+.ps a{cursor:pointer}
+.view{display:none}.view.on{display:block}
+.dn{background:#dcfce7;color:#166534;font-size:12px;padding:4px 8px;border-radius:5px}
+.empty{padding:28px;text-align:center;color:var(--tm)}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#1e293b;color:#fff;padding:12px 20px;border-radius:10px;font:600 13.5px Inter,sans-serif;opacity:0;pointer-events:none;transition:opacity .25s}
+.toast.show{opacity:1}
+.ro-done{border:1px solid #bbf7d0;background:#f0fdf4;border-radius:8px;padding:12px 14px;color:#166534;font-weight:600}
+</style>
+</head>
+<body>
+<div class="pf">
+<aside class="ps">
+<div class="ps-h"><b>maids.cc</b><small>+ nannies <span>+ visa services</span></small></div>
+<div class="ps-g">User overview</div>
+<a><i class="fas fa-th"></i>My Directory</a>
+<a><i class="fas fa-file"></i>Apps Directory</a>
+<a><i class="fas fa-bullseye"></i>OKRs</a>
+<a><i class="fas fa-bullhorn"></i>Announcements</a>
+<div class="ps-g">My activity</div>
+<a class="on" id="navTasks"><i class="fas fa-tasks"></i>My Tasks<em id="navBadge">1</em></a>
+<a><i class="fas fa-file-lines"></i>My Requests</a>
+<a><i class="fas fa-sitemap"></i>Org Review</a>
+<div class="ps-g">My resources</div>
+<a><i class="fas fa-lock"></i>My Accesses</a>
+<a><i class="fas fa-crown"></i>My Assets</a>
+</aside>
+<div class="pm">
+<div class="ph"><h4 id="pageTitle">My Tasks</h4><div class="pu"><span class="ic" style="background:#07aac9"><i class="fas fa-sitemap"></i></span><span class="ic" style="background:#5b4fe5"><i class="fas fa-compass"></i></span><span class="av">SH</span>Sara Haddad</div></div>
+
+<div class="view on" id="vList"><div class="pc"><div class="box">
+<h5><i class="fas fa-list-check"></i>My Tasks <span class="cnt" id="allCnt"></span></h5>
+<div class="tabs" id="tabs"></div>
+<div class="tw"><table>
+<thead><tr><th>Task ID</th><th>Task</th><th>Request type</th><th>Summary</th><th>Requested by</th><th>Target staff</th><th>Status</th><th>Created since</th><th>Actions</th></tr></thead>
+<tbody id="rows"></tbody>
+</table></div>
+</div></div></div>
+
+<div class="view" id="vTask"><div class="pc">
+<button class="pb pb2 back" type="button" id="backBtn"><i class="fas fa-arrow-left"></i>Back to All Tasks</button>
+<div class="card">
+<div class="card-h"><h5><i class="fas fa-cake-candles"></i>Confirm Birth Date - Sara Haddad</h5><span class="rt">Confirm birth date</span></div>
+<div class="card-b">
+<div class="g3">
+<div><div class="lb">Requested by</div>Staff Management</div>
+<div><div class="lb">Request type</div>Confirm Birth Date</div>
+<div><div class="lb">Request date</div>Dec 28, 2026 10:00</div>
+</div>
+<div class="hl">
+<div><div class="lb">Employee</div>Sara Haddad</div>
+<div><div class="lb">Department</div>Delighters L1</div>
+<div><div class="lb">Birth date on ID</div><b>01 Jan 1995</b></div>
+</div>
+<div class="rs"><b><i class="fas fa-comment"></i> Reason for Request</b><p>We want to celebrate your birthday on the right day. For some people, the birth date on their ID is not their real one. Please confirm your real birth date. This does not change your ID, visa, insurance or payroll records.</p></div>
+<form id="f">
+<label class="ck"><input type="checkbox" id="isReal"><span>This is my real birth date: <b>01 Jan 1995</b></span></label>
+<div class="cal" id="cal">
+<p>Enter your real birth date</p>
+<div class="cal-top"><select id="yr" aria-label="Year"></select><select id="mo" aria-label="Month"></select></div>
+<div class="grid" id="days"></div>
+<div class="sel" id="selTxt">No date selected</div>
+</div>
+<div class="acts" id="acts"><button class="pb pbg" type="submit" id="okBtn" disabled><i class="fas fa-check"></i>Confirm</button><button class="pb pb2" type="button" id="later"><i class="fas fa-clock"></i>Remind me later</button></div>
+<div class="ro-done" id="doneBox" style="display:none"></div>
+</form>
+</div>
+<div class="ntabs"><span class="on"><i class="fas fa-note-sticky"></i> Notes (0)</span><span><i class="fas fa-paperclip"></i> Attachments (0)</span><span><i class="fas fa-clock-rotate-left"></i> Task History (<b id="th">0</b>)</span><span><i class="fas fa-diagram-project"></i> Request History (1)</span></div>
+</div>
+</div></div>
+</div>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+{
+const $=i=>document.getElementById(i);
+const M=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const tasks=[
+ {id:32410,name:'Confirm Birth Date - Sara Haddad',sub:'Confirm your real birth date',type:'Confirm birth date',by:'Staff Management',status:'Pending',since:'Today',bd:true},
+ {id:31877,name:'Confirm Department - Sara Haddad',sub:'Monthly staff details check',type:'Confirm department',by:'Staff Management',status:'Done',since:'12 days'},
+ {id:31502,name:'Return Laptop Charger',sub:'Asset return',type:'Asset return',by:'IT Team',status:'Done',since:'20 days'}];
+const T=['Pending','Done','Canceled','Awaiting Approval','Rejected','All'];
+let tab='Pending',picked=null;
+function list(){
+ const n=t=>t==='All'?tasks.length:tasks.filter(x=>x.status===t).length;
+ $('tabs').innerHTML=T.map(t=>'<span data-t="'+t+'" class="'+(t===tab?'on':'')+'">'+t+'<b>'+n(t)+'</b></span>').join('');
+ $('allCnt').textContent=tasks.length;
+ const p=n('Pending');$('navBadge').style.display=p?'flex':'none';$('navBadge').textContent=p;
+ const r=tasks.filter(x=>tab==='All'||x.status===tab);
+ $('rows').innerHTML=r.length?r.map(x=>'<tr><td style="color:var(--tm)">#'+x.id+'</td><td><b>'+x.name+'</b><span class="sm">'+x.sub+'</span></td><td><span class="rt">'+x.type+'</span></td><td>'+x.name+'</td><td>'+x.by+'</td><td>-</td><td><span class="'+(x.status==='Done'?'dn':'st')+'">'+x.status+'</span></td><td><span class="cs"><i class="fas fa-clock"></i> '+x.since+'</span></td><td>'+(x.bd?'<button class="pb pb1" type="button" data-open="1"><i class="fas fa-'+(x.status==='Done'?'eye':'play')+'"></i>'+(x.status==='Done'?'View':'Take Action')+'</button>':'<button class="pb pb2" type="button" data-other="1">View</button>')+'</td></tr>').join(''):'<tr><td colspan="9" class="empty">No tasks here.</td></tr>';
+}
+function show(v){$('vList').classList.toggle('on',v==='list');$('vTask').classList.toggle('on',v==='task');$('pageTitle').textContent=v==='list'?'My Tasks':'Task Action';scrollTo(0,0)}
+function toast(m){const t=$('toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2500)}
+$('tabs').addEventListener('click',e=>{const s=e.target.closest('[data-t]');if(!s)return;tab=s.dataset.t;list()});
+$('rows').addEventListener('click',e=>{if(e.target.closest('[data-open]'))show('task');else if(e.target.closest('[data-other]'))toast('Only the birth date task is in this mockup')});
+$('navTasks').addEventListener('click',()=>{show('list')});
+$('backBtn').addEventListener('click',()=>show('list'));
+$('later').addEventListener('click',()=>{show('list');toast('The task stays in My Tasks. You will get a reminder tomorrow.')});
+for(let y=2008;y>=1950;y--)$('yr').add(new Option(y,y));
+M.forEach((m,i)=>$('mo').add(new Option(m,i)));
+$('yr').value=1995;$('mo').value=0;
+function draw(){
+ const y=+$('yr').value,m=+$('mo').value,first=(new Date(y,m,1).getDay()+6)%7,n=new Date(y,m+1,0).getDate();
+ let h=['Mo','Tu','We','Th','Fr','Sa','Su'].map(d=>'<span>'+d+'</span>').join('')+'<span></span>'.repeat(first);
+ for(let d=1;d<=n;d++){const on=picked&&picked.y===y&&picked.m===m&&picked.d===d;h+='<button type="button" data-d="'+d+'"'+(on?' class="on"':'')+'>'+d+'</button>'}
+ $('days').innerHTML=h;
+}
+const fmt=p=>String(p.d).padStart(2,'0')+' '+M[p.m].slice(0,3)+' '+p.y;
+function upd(){
+ $('cal').style.display=$('isReal').checked?'none':'block';
+ $('okBtn').disabled=!($('isReal').checked||picked);
+ $('selTxt').textContent=picked?'Selected: '+fmt(picked):'No date selected';
+}
+$('days').addEventListener('click',e=>{const d=e.target.dataset.d;if(!d)return;picked={y:+$('yr').value,m:+$('mo').value,d:+d};draw();upd()});
+$('yr').addEventListener('change',draw);$('mo').addEventListener('change',draw);
+$('isReal').addEventListener('change',upd);
+$('f').addEventListener('submit',e=>{
+ e.preventDefault();if($('okBtn').disabled)return;
+ const d=$('isReal').checked?'01 Jan 1995':fmt(picked);
+ tasks[0].status='Done';
+ $('isReal').closest('label').style.display='none';$('cal').style.display='none';$('acts').style.display='none';
+ $('doneBox').style.display='block';$('doneBox').innerHTML='<i class="fas fa-check"></i> Confirmed. Birthday to celebrate: '+d+'. No more reminders.';
+ $('th').textContent='1';
+ tab='Done';list();toast('Birth date confirmed');
+});
+draw();upd();list();
+}
+</script>
+</body>
+</html>
